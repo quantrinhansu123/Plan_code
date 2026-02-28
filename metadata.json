@@ -1,0 +1,5 @@
+{
+  "name": "Tech Request Board",
+  "description": "A technical request management dashboard featuring a data grid with status tracking, solutions, and feedback mechanisms.",
+  "requestFramePermissions": []
+}
